@@ -1,86 +1,64 @@
-<h1 align="center">Hi <img src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Mario_Hello_Big.gif" width="30px">, I'm Roshan Kumar Sinha</h1> 
-<h3 align="center">ML Engineer | B.Sc Physics | AI & LLM Enthusiast</h3> 
+<h1 align="center">Hi, I'm Roshan Kumar Sinha 👋</h1>
+<h3 align="center">ML Engineer @ Xcelore · B.Sc Physics</h3>
 
 <p align="center">
-  <img src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Rocket.gif" width="18px"> Machine Learning by day, Physics by night! 🎯
+I build machine learning systems end to end: deep learning from first principles, computer vision, NLP and recommendation, shipped as APIs and apps.
 </p>
 
 <p align="center">
-  <img alt="GIF" src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Medal.gif" width="20px"> Ask me about <b>Statistics, Machine Learning & Physics</b><br>
-  <img alt="GIF" src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/powerup.gif" width="20px"> Turning AI complexity into seamless solutions—LLMs, vision, and recommendations that just work.<br>
-  <img alt="GIF" src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/gandalf_parrot.gif" width="20px"> Follow me on <a href="https://www.linkedin.com/in/roshan-sinha/">LinkedIn</a>.
+  <a href="https://www.linkedin.com/in/roshan-sinha/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
+  <a href="mailto:roshanguptark432@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white"></a>
+  <a href="https://www.hackerrank.com/roshanguptark432"><img alt="HackerRank" src="https://img.shields.io/badge/HackerRank-2EC866?style=flat-square&logo=hackerrank&logoColor=white"></a>
 </p>
 
 ---
 
-<table align="center">
-  <tr>
-    <td align="center">
-      <img alt="Aspiring Data Scientist" width="400" height="400" src="https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe5658e59-9617-4ff8-bc76-880c9b3aa77f_722x472.gif">
-    </td>
-    <td align="center">
-      <img src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Mario_Gameplay.gif" alt="Mario Game" width="400" height="400">
-    </td>
-  </tr>
-</table>
+### 🚀 Featured projects
+
+| Project | What it does | Stack |
+|---|---|---|
+| [**puregrad**](https://github.com/roshancharlie/puregrad) | Deep learning for tables in pure Python: a batched reverse-mode autodiff engine, a residual tabular network with embeddings, AdamW and multi-process training. No NumPy, no PyTorch. **91.47% test accuracy** on the 581k-row UCI Covertype dataset. | Python stdlib |
+| [**Image-Studio**](https://github.com/roshancharlie/Image-Studio) | Image toolkit with deep-learning background removal and a parallel bulk image downloader for building datasets. | PyTorch, OpenCV, Hugging Face |
+| [**YOLOv11 End-to-End App**](https://github.com/roshancharlie/Yolov11-End-to-End-APP) | Object detection service: YOLOv11 model behind a FastAPI REST API, a web UI for uploads, packaged with Docker. | YOLOv11, FastAPI, Docker |
+| [**Mini IMDb**](https://github.com/roshancharlie/Mini-Imdb-Application) | Movie search, content-based recommendations (LSA + KNN) and sentiment analysis of scraped reviews. | Streamlit, scikit-learn, NLTK, Selenium |
+| [**Voice Clone with Bark**](https://github.com/roshancharlie/Voice-Clone-Model-Using-Bark) | Clones a voice from a short WAV sample using HuBERT semantic tokens and Bark text-to-speech. | PyTorch, Bark, HuBERT |
+| [**Hindi → English Transliteration**](https://github.com/roshancharlie/Hindi-To-English-Transliteration-Model) | Character-level sequence-to-sequence encoder-decoder that transliterates Hindi words into English script. | TensorFlow, RNN |
+
+<sub>More: [College Chatbot](https://github.com/roshancharlie/College-Chatbot-Using-ML-and-NLP) · [Myntra Discount Prediction](https://github.com/roshancharlie/Myntra-Discount-Prediction-Model) · [TATA Motors Price Forecasting](https://github.com/roshancharlie/TATA-Motors-Close-Price-Forecasting) · [NLP Roadmap](https://github.com/roshancharlie/Natural-Language-Processing-NLP-Roadmap)</sub>
+
+---
+
+### 🛠️ Skills
+
+**ML & DL:**
+<img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white">
+<img alt="TensorFlow" src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white">
+<img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white">
+<img alt="Hugging Face" src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black">
+<img alt="ONNX" src="https://img.shields.io/badge/ONNX-005CED?style=flat-square&logo=onnx&logoColor=white">
+<img alt="OpenCV" src="https://img.shields.io/badge/OpenCV-27338E?style=flat-square&logo=opencv&logoColor=white">
+
+**Data:**
+<img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
+<img alt="NumPy" src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white">
+<img alt="Pandas" src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white">
+<img alt="SciPy" src="https://img.shields.io/badge/SciPy-0C55A5?style=flat-square&logo=scipy&logoColor=white">
+<img alt="Plotly" src="https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white">
+<img alt="Jupyter" src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white">
+
+**Serving & storage:**
+<img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white">
+<img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white">
+<img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white">
+<img alt="MySQL" src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white">
+<img alt="Neo4j" src="https://img.shields.io/badge/Neo4j-4581C3?style=flat-square&logo=neo4j&logoColor=white">
+<img alt="Elasticsearch" src="https://img.shields.io/badge/Elasticsearch-005571?style=flat-square&logo=elasticsearch&logoColor=white">
+
+---
+
+### 📊 GitHub stats
 
 <p align="center">
-  <a href="https://github.com/roshancharlie">
-    <img src="https://komarev.com/ghpvc/?username=roshancharlie&color=blue&style=flat)" alt="Profile Views Counter" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=roshancharlie&&theme=monokai" alt="GitHub Trophies" />
-  </a>
-</p>
-
-<div align="center"> 
-  <h3>Connect with Me <a href="https://gifyu.com/image/Zy2f"><img src="https://github.com/milaan9/milaan9/blob/main/Handshake.gif" width="60"></a></h3>
-  <p>
-    <a href="mailto:roshanguptark432@gmail.com" target="_blank"><img alt="Gmail" width="25px" src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Gmail.svg"></a>
-    <a href="https://www.linkedin.com/in/roshan-sinha/" target="_blank"><img alt="LinkedIn" width="25px" src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Linkedin.svg"></a>
-    <a href="https://www.instagram.com/roshan_the_constant/?hl=en" target="_blank"><img alt="Instagram" width="25px" src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Instagram.svg"></a>
-    <a href="https://www.hackerrank.com/roshanguptark432" target="_blank"><img alt="HackerRank" width="25px" src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/HackerRank.svg"></a>
-    <a href="https://github.com/roshancharlie" target="_blank"><img src="https://cdn.svgporn.com/logos/github-icon.svg" alt="GitHub" width="25px"></a>
-  </p>
-</div>
-
-<h3 align="left">Languages and Tools:</h3> 
-<p align="center">
-  <a href="https://github.com/roshancharlie?tab=repositories&language=python" target="_blank"><img alt="Python" src="https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=darkgreen"></a>
-  <a href="https://github.com/roshancharlie?tab=repositories&language=Jupyter%20Notebook" target="_blank"><img alt="Jupyter" src="https://img.shields.io/badge/Jupyter-F37626.svg?&style=flat-square&logo=Jupyter&logoColor=white"></a>
-  <a href="https://github.com/roshancharlie/Python-Code" target="_blank"><img alt="NumPy" src="https://img.shields.io/badge/Numpy-777BB4?style=flat-square&logo=numpy&logoColor=white"></a>
-  <a href="https://github.com/roshancharlie/Python-Code" target="_blank"><img alt="Pandas" src="https://img.shields.io/badge/Pandas-2C2D72?style=flat-square&logo=pandas&logoColor=white"></a>
-  <a href="https://github.com/roshancharlie/Python-Code" target="_blank"><img alt="Plotly" src="https://img.shields.io/badge/Plotly-%233F4F75?style=flat-square&logo=plotly&logoColor=white"></a>
-  <a href="https://github.com/roshancharlie/Machine-Learning-Practise-Project" target="_blank"><img alt="ScikitLearn" src="https://img.shields.io/badge/scikit_learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white"></a>
-  <a href="https://github.com/roshancharlie/93_Python_Data_Analytics_Projects" target="_blank"><img alt="SciPy" src="https://img.shields.io/badge/SciPy-%230C55A5?style=flat-square&logo=scipy&logoColor=white"></a>
-  <a href="https://github.com/roshancharlie?tab=repositories&language=TeX" target="_blank"><img alt="LaTeX" src="https://img.shields.io/badge/ONNX-005CED.svg?style=for-the-badge&logo=ONNX&logoColor=white"></a>
-  <a href="https://github.com/roshancharlie?tab=repositories&language=python" target="_blank"><img alt="LaTeX" src="https://img.shields.io/badge/-HuggingFace-FDEE21?style=for-the-badge&logo=HuggingFace&logoColor=black"></a>
-  <a href="https://github.com/roshancharlie?tab=repositories&language=python" target="_blank"><img alt="LaTeX" src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"></a>
-  <a href="https://github.com/roshancharlie?tab=repositories&language=python" target="_blank"><img alt="LaTeX" src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"></a>
-  <a href="https://github.com/roshancharlie?tab=repositories&language=python" target="_blank"><img alt="LaTeX" src="https://img.shields.io/badge/Docker-2CA5E0?style=for-the-badge&logo=docker&logoColor=white"></a>
-  <a href="https://github.com/roshancharlie?tab=repositories&language=python" target="_blank"><img alt="LaTeX" src="https://img.shields.io/badge/fastapi-109989?style=for-the-badge&logo=FASTAPI&logoColor=white"></a>
-  <a href="https://github.com/roshancharlie?tab=repositories&language=python" target="_blank"><img alt="LaTeX" src="https://img.shields.io/badge/OpenCV-27338e?style=for-the-badge&logo=OpenCV&logoColor=white"></a>
-  <a href="https://github.com/roshancharlie?tab=repositories&language=python" target="_blank"><img alt="LaTeX" src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white"></a>
-  <a href="https://github.com/roshancharlie?tab=repositories&language=python" target="_blank"><img alt="LaTeX" src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white"></a>
-  <a href="https://github.com/roshancharlie?tab=repositories&language=python" target="_blank"><img alt="LaTeX" src="https://img.shields.io/badge/Neo4j-018bff?style=for-the-badge&logo=neo4j&logoColor=white"></a>
-  <a href="https://github.com/roshancharlie?tab=repositories&language=python" target="_blank"><img alt="LaTeX" src="https://img.shields.io/badge/Elastic_Search-005571?style=for-the-badge&logo=elasticsearch&logoColor=white"></a>
-</p>
-<h3 align="center">📊 GitHub Stats</h3>
-
-<table align="center">
-  <tr>
-    <td align="center">
-      <img src="https://github-readme-stats.vercel.app/api?username=roshancharlie&theme=dark&hide_border=false&include_all_commits=false&count_private=true" alt="GitHub Stats">
-    </td>
-    <td align="center">
-      <img src="https://github-readme-streak-stats.herokuapp.com/?user=roshancharlie&theme=dark&hide_border=false" alt="GitHub Streak">
-    </td>
-  </tr>
-</table>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=roshancharlie&theme=dark&hide_border=false&include_all_commits=false&count_private=true&layout=compact" alt="Top Languages">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=roshancharlie&theme=dark&count_private=true" alt="GitHub stats">
+  <img height="165" src="https://streak-stats.demolab.com/?user=roshancharlie&theme=dark" alt="GitHub streak">
 </p>

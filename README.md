@@ -17,7 +17,7 @@ I build machine learning systems end to end: deep learning from first principles
 
 | Project | What it does | Stack |
 |---|---|---|
-| [**puregrad**](https://github.com/roshancharlie/puregrad) | Deep learning for tables in pure Python: a batched reverse-mode autodiff engine, a residual tabular network with embeddings, AdamW and multi-process training. No NumPy, no PyTorch. **91.47% test accuracy** on the 581k-row UCI Covertype dataset. | Python stdlib |
+| [**plaingrad**](https://github.com/roshancharlie/plaingrad) | Deep learning for tables in pure Python: a batched reverse-mode autodiff engine, a residual tabular network with embeddings, AdamW and multi-process training. No NumPy, no PyTorch. **91.47% test accuracy** on the 581k-row UCI Covertype dataset. | Python stdlib |
 | [**Image-Studio**](https://github.com/roshancharlie/Image-Studio) | Image toolkit with deep-learning background removal and a parallel bulk image downloader for building datasets. | PyTorch, OpenCV, Hugging Face |
 | [**YOLOv11 End-to-End App**](https://github.com/roshancharlie/Yolov11-End-to-End-APP) | Object detection service: YOLOv11 model behind a FastAPI REST API, a web UI for uploads, packaged with Docker. | YOLOv11, FastAPI, Docker |
 | [**Mini IMDb**](https://github.com/roshancharlie/Mini-Imdb-Application) | Movie search, content-based recommendations (LSA + KNN) and sentiment analysis of scraped reviews. | Streamlit, scikit-learn, NLTK, Selenium |

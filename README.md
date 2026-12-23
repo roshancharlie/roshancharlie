@@ -19,7 +19,7 @@ I build machine learning systems end to end: deep learning from first principles
 - **[Mini IMDb](https://github.com/roshancharlie/Mini-Imdb-Application)**: typo-proof movie search and recommendations that say why, for 19,622 movies and shows.
 - **[Image-Studio](https://github.com/roshancharlie/Image-Studio)**: background removal, object erasing, upscaling, detection and text reading as plain Python functions.
 
-<sub>More: [YOLOv11 App](https://github.com/roshancharlie/Yolov11-End-to-End-APP) · [Voice Clone](https://github.com/roshancharlie/Voice-Clone-Model-Using-Bark) · [Hindi Transliteration](https://github.com/roshancharlie/Hindi-To-English-Transliteration-Model) · [College Chatbot](https://github.com/roshancharlie/College-Chatbot-Using-ML-and-NLP) · [Myntra Discount Prediction](https://github.com/roshancharlie/Myntra-Discount-Prediction-Model) · [TATA Motors Price Forecasting](https://github.com/roshancharlie/TATA-Motors-Close-Price-Forecasting) · [NLP Roadmap](https://github.com/roshancharlie/Natural-Language-Processing-NLP-Roadmap)</sub>
+<sub>More: [YOLOv11 App](https://github.com/roshancharlie/Yolov11-End-to-End-APP) · [Voice Clone](https://github.com/roshancharlie/Voice-Clone-Model-Using-Bark) · [Hindi Transliteration](https://github.com/roshancharlie/Hindi-To-English-Transliteration-Model) · [College Chatbot](https://github.com/roshancharlie/College-Chatbot-Using-ML-and-NLP) · [Myntra Discount Prediction](https://github.com/roshancharlie/Myntra-Discount-Prediction-Model) · [TATA Motors Price Forecasting](https://github.com/roshancharlie/TATA-Motors-Close-Price-Forecasting)</sub>
 
 ---
 

@@ -1,45 +1,64 @@
-<a href="https://github.com/roshancharlie/plaingrad">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-    <img src="assets/hero-light.svg" width="100%" alt="Roshan Kumar Sinha. A neural network learning to separate two spirals.">
-  </picture>
-</a>
+<h1 align="center">Hi, I'm Roshan Kumar Sinha 👋</h1>
+<h3 align="center">ML Engineer @ Xcelore · B.Sc Physics</h3>
 
-I'm an ML engineer at Xcelore with a B.Sc. in Physics. I build machine learning systems end to end, from the gradient code to the app people use.
+<p align="center">
+I build machine learning systems end to end: deep learning from first principles, computer vision, NLP and recommendation, shipped as APIs and apps.
+</p>
 
-The animation above is a real training run of [plaingrad](https://github.com/roshancharlie/plaingrad), my deep learning library in pure Python: a small network learning to separate two spirals.
+<p align="center">
+  <a href="https://www.linkedin.com/in/roshan-sinha/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
+  <a href="mailto:roshanguptark432@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white"></a>
+  <a href="https://www.hackerrank.com/roshanguptark432"><img alt="HackerRank" src="https://img.shields.io/badge/HackerRank-2EC866?style=flat-square&logo=hackerrank&logoColor=white"></a>
+</p>
 
-[LinkedIn](https://www.linkedin.com/in/roshan-sinha/) · [Email](mailto:roshanguptark432@gmail.com) · [HackerRank](https://www.hackerrank.com/roshanguptark432)
+---
 
-## Selected work
+### 🚀 Featured projects
 
-### [plaingrad](https://github.com/roshancharlie/plaingrad)
+| Project | What it does | Stack |
+|---|---|---|
+| [**plaingrad**](https://github.com/roshancharlie/plaingrad) | Deep learning for tables in pure Python: a batched reverse-mode autodiff engine, a residual tabular network with embeddings, AdamW and multi-process training. No NumPy, no PyTorch. **91.47% test accuracy** on the 581k-row UCI Covertype dataset. | Python stdlib |
+| [**Image-Studio**](https://github.com/roshancharlie/Image-Studio) | Image toolkit with deep-learning background removal and a parallel bulk image downloader for building datasets. | PyTorch, OpenCV, Hugging Face |
+| [**YOLOv11 End-to-End App**](https://github.com/roshancharlie/Yolov11-End-to-End-APP) | Object detection service: YOLOv11 model behind a FastAPI REST API, a web UI for uploads, packaged with Docker. | YOLOv11, FastAPI, Docker |
+| [**Mini IMDb**](https://github.com/roshancharlie/Mini-Imdb-Application) | Movie search, content-based recommendations (LSA + KNN) and sentiment analysis of scraped reviews. | Streamlit, scikit-learn, NLTK, Selenium |
+| [**Voice Clone with Bark**](https://github.com/roshancharlie/Voice-Clone-Model-Using-Bark) | Clones a voice from a short WAV sample using HuBERT semantic tokens and Bark text-to-speech. | PyTorch, Bark, HuBERT |
+| [**Hindi → English Transliteration**](https://github.com/roshancharlie/Hindi-To-English-Transliteration-Model) | Character-level sequence-to-sequence encoder-decoder that transliterates Hindi words into English script. | TensorFlow, RNN |
 
-Deep learning for tables using only Python's standard library: batched reverse-mode autodiff, residual networks with embeddings, AdamW and multi-process training. It reaches **91.47% test accuracy** on the 581,012-row UCI Covertype dataset ([results](https://github.com/roshancharlie/plaingrad/blob/main/docs/results.md)).
+<sub>More: [College Chatbot](https://github.com/roshancharlie/College-Chatbot-Using-ML-and-NLP) · [Myntra Discount Prediction](https://github.com/roshancharlie/Myntra-Discount-Prediction-Model) · [TATA Motors Price Forecasting](https://github.com/roshancharlie/TATA-Motors-Close-Price-Forecasting) · [NLP Roadmap](https://github.com/roshancharlie/Natural-Language-Processing-NLP-Roadmap)</sub>
 
-### [Mini IMDb](https://github.com/roshancharlie/Mini-Imdb-Application)
+---
 
-Finds what to watch across Netflix, Prime Video and Disney+, and says why it picked each title. Its recommendations score **0.484 nDCG@10, up from 0.171** in the first version, on 879 held-out films. The data is an [open dataset on Hugging Face](https://huggingface.co/datasets/roshanmlds/mini-imdb-streaming-titles).
+### 🛠️ Skills
 
-<a href="https://github.com/roshancharlie/Mini-Imdb-Application"><img src="https://raw.githubusercontent.com/roshancharlie/Mini-Imdb-Application/main/docs/demo.gif" width="100%" alt="Typing 'incpetion' finds Inception, then shows its details and similar titles with reasons"></a>
+**ML & DL:**
+<img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white">
+<img alt="TensorFlow" src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white">
+<img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white">
+<img alt="Hugging Face" src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black">
+<img alt="ONNX" src="https://img.shields.io/badge/ONNX-005CED?style=flat-square&logo=onnx&logoColor=white">
+<img alt="OpenCV" src="https://img.shields.io/badge/OpenCV-27338E?style=flat-square&logo=opencv&logoColor=white">
 
-### [Image Studio](https://github.com/roshancharlie/Image-Studio)
+**Data:**
+<img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
+<img alt="NumPy" src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white">
+<img alt="Pandas" src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white">
+<img alt="SciPy" src="https://img.shields.io/badge/SciPy-0C55A5?style=flat-square&logo=scipy&logoColor=white">
+<img alt="Plotly" src="https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white">
+<img alt="Jupyter" src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white">
 
-Computer vision as plain Python functions: background removal, object erasing, upscaling, detection, tracking, face matching and text reading. Models run on ONNX Runtime, on a CPU or an NVIDIA GPU.
+**Serving & storage:**
+<img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white">
+<img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white">
+<img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white">
+<img alt="MySQL" src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white">
+<img alt="Neo4j" src="https://img.shields.io/badge/Neo4j-4581C3?style=flat-square&logo=neo4j&logoColor=white">
+<img alt="Elasticsearch" src="https://img.shields.io/badge/Elasticsearch-005571?style=flat-square&logo=elasticsearch&logoColor=white">
 
-## More projects
+---
 
-| Project | What it does |
-|---|---|
-| [YOLOv11 app](https://github.com/roshancharlie/Yolov11-End-to-End-APP) | Object detection behind a FastAPI service and a web page, packaged with Docker |
-| [College chatbot](https://github.com/roshancharlie/College-Chatbot-Using-ML-and-NLP) | Intent classifier with a Flask chat page; my most starred repository |
-| [Voice cloning](https://github.com/roshancharlie/Voice-Clone-Model-Using-Bark) | Speech in a cloned voice from a short recording, using HuBERT and Bark |
-| [Hindi transliteration](https://github.com/roshancharlie/Hindi-To-English-Transliteration-Model) | Sequence-to-sequence network that writes Hindi words in English letters |
-| [Myntra discounts](https://github.com/roshancharlie/Myntra-Discount-Prediction-Model) | Predicts discounts on fashion items from brand, category and reviews |
-| [Tata Motors prices](https://github.com/roshancharlie/TATA-Motors-Close-Price-Forecasting) | Compares regression models on closing prices |
+### 📊 GitHub stats
 
-## Tools I use
-
-**Modelling:** Python, PyTorch, TensorFlow, scikit-learn, Hugging Face, ONNX, OpenCV<br>
-**Data:** NumPy, Pandas, SciPy, Plotly, Jupyter<br>
-**Serving and storage:** FastAPI, Docker, MongoDB, MySQL, Neo4j, Elasticsearch
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=roshancharlie&theme=dark&count_private=true" alt="GitHub stats">
+  <img height="165" src="https://streak-stats.demolab.com/?user=roshancharlie&theme=dark" alt="GitHub streak">
+</p>

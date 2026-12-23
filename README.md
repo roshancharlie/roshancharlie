@@ -18,9 +18,9 @@ I build machine learning systems end to end: deep learning from first principles
 | Project | What it does | Stack |
 |---|---|---|
 | [**plaingrad**](https://github.com/roshancharlie/plaingrad) | Deep learning for tables in pure Python: a batched reverse-mode autodiff engine, a residual tabular network with embeddings, AdamW and multi-process training. No NumPy, no PyTorch. **91.47% test accuracy** on the 581k-row UCI Covertype dataset. | Python stdlib |
-| [**Image-Studio**](https://github.com/roshancharlie/Image-Studio) | Image toolkit with deep-learning background removal and a parallel bulk image downloader for building datasets. | PyTorch, OpenCV, Hugging Face |
+| [**Image-Studio**](https://github.com/roshancharlie/Image-Studio) | Image tools as plain Python functions: background removal, object erasing, upscaling, detection, tracking and text reading. | ONNX Runtime, NumPy, Pillow |
 | [**YOLOv11 End-to-End App**](https://github.com/roshancharlie/Yolov11-End-to-End-APP) | Object detection service: YOLOv11 model behind a FastAPI REST API, a web UI for uploads, packaged with Docker. | YOLOv11, FastAPI, Docker |
-| [**Mini IMDb**](https://github.com/roshancharlie/Mini-Imdb-Application) | Movie search, content-based recommendations (LSA + KNN) and sentiment analysis of scraped reviews. | Streamlit, scikit-learn, NLTK, Selenium |
+| [**Mini IMDb**](https://github.com/roshancharlie/Mini-Imdb-Application) | Typo-proof movie search, recommendations that say why, and review sentiment analysis for 19,622 movies and shows. | Gradio, scikit-learn, BGE embeddings |
 | [**Voice Clone with Bark**](https://github.com/roshancharlie/Voice-Clone-Model-Using-Bark) | Clones a voice from a short WAV sample using HuBERT semantic tokens and Bark text-to-speech. | PyTorch, Bark, HuBERT |
 | [**Hindi → English Transliteration**](https://github.com/roshancharlie/Hindi-To-English-Transliteration-Model) | Character-level sequence-to-sequence encoder-decoder that transliterates Hindi words into English script. | TensorFlow, RNN |
 
